@@ -1,6 +1,6 @@
 ---
 title: "LLM-stuff"
-permalink: /talks/
+permalink: /LLM-stuff/
 author_profile: true
 ---
 {% include base_path %}
