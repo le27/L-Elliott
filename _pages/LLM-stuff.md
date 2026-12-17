@@ -8,3 +8,4 @@ author_profile: true
 Last updated 17/12/2026
 
 [The Thompson Ring](https://le27.github.io/L-Elliott/files/ThompsonRing.pdf)
+[The Thompson Semiring](https://le27.github.io/L-Elliott/files/ThompsonSemiring.pdf)
