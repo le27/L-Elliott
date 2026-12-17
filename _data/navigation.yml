@@ -23,3 +23,7 @@ main:
 
   - title: "Polls"
     url: /polls/
+    
+  - title: "LLM-stuff"
+    url: /LLM-stuff/
+    
