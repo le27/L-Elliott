@@ -36,7 +36,7 @@ The human emoji 🧑 marks any of my papers written by humans (which will be all
 10. 🧑[L Elliott, A Levine and J Mitchell. E-disjunctive inverse semigroups, 2024](https://arxiv.org/abs/2405.19825)
 [Published in Journal of Algebra](https://doi.org/10.1016/j.jalgebra.2025.08.041)
 
-9. 🧑[B de Witt and L Elliott. Finite Presentability of Brin-Higman-Thompson Monoids via Free J\'onsson-Tarski Algebras, 2023](https://arxiv.org/abs/2303.16044)[Published in Semigroup Forum](https://doi.org/10.1007/s00233-026-10703-w)
+9. 🧑[B de Witt and L Elliott. Finite Presentability of Brin-Higman-Thompson Monoids via Free J\'onsson-Tarski Algebras, 2023](https://arxiv.org/abs/2303.16044) [Published in Semigroup Forum](https://doi.org/10.1007/s00233-026-10703-w)
 
 8. 🧑[S Bardyla, L Elliott, J Mitchell and Y Peresse, Topological embeddings into transformation monoids, 2023](https://arxiv.org/abs/2302.08988)
 [Published in Forum Mathematicum](https://doi.org/10.1515/forum-2023-0230)
