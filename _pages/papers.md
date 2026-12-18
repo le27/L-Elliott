@@ -4,7 +4,7 @@ permalink: /papers/
 author_profile: true
 ---
 
-Last updated 17/11/2026
+Last updated 18/12/2026
 
 I have not yet used of AI to aid in my research. However it is likely that I or my coauthors will eventually opt to use AI as a tool to aid in our work. If this ever happens, my work will continue to be fully verified by me personally. In particular I will continue to take full responsibility for the mathematics in my papers. 
 The human emoji 🧑 marks any of my papers written by humans (which will be all of them). The robot emoji 🤖 will be used to mark papers written with the assistance of AI (currently none of them). I stole the cute emoji idea from [Cary Malkiewich](https://people.math.binghamton.edu/malkiewich/).
@@ -36,7 +36,7 @@ The human emoji 🧑 marks any of my papers written by humans (which will be all
 10. 🧑[L Elliott, A Levine and J Mitchell. E-disjunctive inverse semigroups, 2024](https://arxiv.org/abs/2405.19825)
 [Published in Journal of Algebra](https://doi.org/10.1016/j.jalgebra.2025.08.041)
 
-9. 🧑[B de Witt and L Elliott. Finite Presentability of Brin-Higman-Thompson Monoids via Free J\'onsson-Tarski Algebras, 2023](https://arxiv.org/abs/2303.16044)[Accepted in Semigroup Forum]
+9. 🧑[B de Witt and L Elliott. Finite Presentability of Brin-Higman-Thompson Monoids via Free J\'onsson-Tarski Algebras, 2023](https://arxiv.org/abs/2303.16044)[Published in Semigroup Forum](https://doi.org/10.1007/s00233-026-10703-w)
 
 8. 🧑[S Bardyla, L Elliott, J Mitchell and Y Peresse, Topological embeddings into transformation monoids, 2023](https://arxiv.org/abs/2302.08988)
 [Published in Forum Mathematicum](https://doi.org/10.1515/forum-2023-0230)
@@ -78,7 +78,7 @@ Currently working on more projects with the following authors [L Elliott], [L El
 Average paper length: $(37+17+52+39+10+21+9+19+23+38+23+22+21+10+12+13+43+12+21+15+33)/21 \approx 23.33$ pages.
 
 ##### Publication count
-11/21 of lunas papers are currently published in journals.
+12/21 of lunas papers are currently published in journals.
 
 ##### Previous Coauthors
 
